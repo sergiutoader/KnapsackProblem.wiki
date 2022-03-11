@@ -38,44 +38,44 @@ Pthreads
 
 ##### Numar thread-uri = 1
 
-![call_tree](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/a0a08baddf7f0ef0a0a5a6f9e8b603fa/call_tree.jpeg)![functions](/uploads/09c1fccce71329c89f557153aeb21d8d/functions.jpeg)![source1](/uploads/b7622d50347b0fbbfa08cbcac46b290a/source1.jpeg)![source2](/uploads/e793348a012822a39cd00fd78a843d8e/source2.jpeg)
+![call_tree](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/a0a08baddf7f0ef0a0a5a6f9e8b603fa/call_tree.jpeg)![functions](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/09c1fccce71329c89f557153aeb21d8d/functions.jpeg)![source1](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/b7622d50347b0fbbfa08cbcac46b290a/source1.jpeg)![source2](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/e793348a012822a39cd00fd78a843d8e/source2.jpeg)
 
 ##### Numar thread-uri = 8
 
-![WhatsApp_Image_2021-12-06_at_23.27.10](/uploads/1ab6937aec3e05c9143885bfed1b2900/WhatsApp_Image_2021-12-06_at_23.27.10.jpeg)![WhatsApp_Image_2021-12-06_at_23.26.46](/uploads/40462d195dac86cdca7d132705886295/WhatsApp_Image_2021-12-06_at_23.26.46.jpeg)![WhatsApp_Image_2021-12-06_at_23.28.01](/uploads/a1389ac547285ae9221d9471f1ace5e9/WhatsApp_Image_2021-12-06_at_23.28.01.jpeg)![WhatsApp_Image_2021-12-06_at_23.27.32](/uploads/e48d2a9fc91d2d90a4dc559e02d86a75/WhatsApp_Image_2021-12-06_at_23.27.32.jpeg)
+![WhatsApp_Image_2021-12-06_at_23.27.10](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/1ab6937aec3e05c9143885bfed1b2900/WhatsApp_Image_2021-12-06_at_23.27.10.jpeg)![WhatsApp_Image_2021-12-06_at_23.26.46](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/40462d195dac86cdca7d132705886295/WhatsApp_Image_2021-12-06_at_23.26.46.jpeg)![WhatsApp_Image_2021-12-06_at_23.28.01](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/a1389ac547285ae9221d9471f1ace5e9/WhatsApp_Image_2021-12-06_at_23.28.01.jpeg)![WhatsApp_Image_2021-12-06_at_23.27.32](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/e48d2a9fc91d2d90a4dc559e02d86a75/WhatsApp_Image_2021-12-06_at_23.27.32.jpeg)
 
 ##### Numar thread-uri = 32
 
-![WhatsApp_Image_2021-12-06_at_23.28.46](/uploads/fa2641c735bba41333dcd6084740240a/WhatsApp_Image_2021-12-06_at_23.28.46.jpeg)![WhatsApp_Image_2021-12-06_at_23.29.04](/uploads/9aa02ca9fb2b585308ec0ecd3a92cf91/WhatsApp_Image_2021-12-06_at_23.29.04.jpeg)![WhatsApp_Image_2021-12-06_at_23.29.53](/uploads/436f8fef69bce54cf3f5bfe325d21fc2/WhatsApp_Image_2021-12-06_at_23.29.53.jpeg)![WhatsApp_Image_2021-12-06_at_23.29.31](/uploads/38cc8c29781955323b53d77f6fc10014/WhatsApp_Image_2021-12-06_at_23.29.31.jpeg)
+![WhatsApp_Image_2021-12-06_at_23.28.46](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/fa2641c735bba41333dcd6084740240a/WhatsApp_Image_2021-12-06_at_23.28.46.jpeg)![WhatsApp_Image_2021-12-06_at_23.29.04](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/9aa02ca9fb2b585308ec0ecd3a92cf91/WhatsApp_Image_2021-12-06_at_23.29.04.jpeg)![WhatsApp_Image_2021-12-06_at_23.29.53](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/436f8fef69bce54cf3f5bfe325d21fc2/WhatsApp_Image_2021-12-06_at_23.29.53.jpeg)![WhatsApp_Image_2021-12-06_at_23.29.31](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/38cc8c29781955323b53d77f6fc10014/WhatsApp_Image_2021-12-06_at_23.29.31.jpeg)
 
 Openmp
 ===
 
 ##### Numar thread-uri = 8
 
-![8threads-call_tree](/uploads/b81fc605827d9e19a41183660d3fb382/8threads-call_tree.jpg)
+![8threads-call_tree](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/b81fc605827d9e19a41183660d3fb382/8threads-call_tree.jpg)
 
-![8threads-functions](/uploads/148b7f234c6f7eb04a1a4562842dc534/8threads-functions.jpg)
+![8threads-functions](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/148b7f234c6f7eb04a1a4562842dc534/8threads-functions.jpg)
 
-![8threads-source1](/uploads/b80f3a91392482128b79494fe0d9300f/8threads-source1.jpg)
+![8threads-source1](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/b80f3a91392482128b79494fe0d9300f/8threads-source1.jpg)
 
-![8threads-source2](/uploads/dd183d0d4cab71a2a19cc784ab6a51e6/8threads-source2.jpg)
+![8threads-source2](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/dd183d0d4cab71a2a19cc784ab6a51e6/8threads-source2.jpg)
 
 
 ##### Timpi de rulare (Pthreads)
 
-![WhatsApp_Image_2021-12-13_at_9.07.09_PM](/uploads/060f6ca836cfd496ed6cf8f46ecc8cc2/WhatsApp_Image_2021-12-13_at_9.07.09_PM.jpeg)
+![WhatsApp_Image_2021-12-13_at_9.07.09_PM](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/060f6ca836cfd496ed6cf8f46ecc8cc2/WhatsApp_Image_2021-12-13_at_9.07.09_PM.jpeg)
 
 ##### Timpi de rulare (Openmp)
-![Screenshot_2021-12-13_at_21.03.04](/uploads/b9ca5f88337a680be2ae08d13ad8c57d/Screenshot_2021-12-13_at_21.03.04.png)
+![Screenshot_2021-12-13_at_21.03.04](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/b9ca5f88337a680be2ae08d13ad8c57d/Screenshot_2021-12-13_at_21.03.04.png)
 
 ##### Timpi de rulare (Comparatie)
 
-![Screenshot_2021-12-13_at_21.25.49](/uploads/0765839c1d8f86fdf127c5bbf312b31f/Screenshot_2021-12-13_at_21.25.49.png)
+![Screenshot_2021-12-13_at_21.25.49](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/0765839c1d8f86fdf127c5bbf312b31f/Screenshot_2021-12-13_at_21.25.49.png)
 
 ##### Grafic eficienta
 
-![Screenshot_2021-12-13_at_21.39.30](/uploads/3d2c921ad7c1f4924e7ff621aa66706b/Screenshot_2021-12-13_at_21.39.30.png)
+![Screenshot_2021-12-13_at_21.39.30](https://gitlab.cs.pub.ro/APP-2021/KnapsackProblem/uploads/3d2c921ad7c1f4924e7ff621aa66706b/Screenshot_2021-12-13_at_21.39.30.png)
 
 Progres
 ===
